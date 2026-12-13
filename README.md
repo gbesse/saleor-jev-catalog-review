@@ -70,3 +70,12 @@ Tests use synthetic Jev responses and host event fixtures. Threshold `0.9` in `p
 Host reference / Référence de l’hôte / Referencia del host: https://docs.saleor.io/developer/extending/webhooks/payload-signature
 
 The receiver listens on `127.0.0.1:8080` by default; use a TLS reverse proxy for remote webhooks. `LISTEN_HOST` and `PORT` can override the bind address. / Le service écoute par défaut sur `127.0.0.1:8080` ; utiliser un proxy TLS pour les webhooks distants. / El servicio escucha por defecto en `127.0.0.1:8080`; usa un proxy TLS para webhooks remotos.
+
+
+## Mise à jour / Update / Actualización
+
+Le budget de texte tient compte des octets UTF-8 avant la requête.
+
+Enforce the text budget in UTF-8 bytes before the provider request.
+
+Aplicar el presupuesto de texto en bytes UTF-8 antes de la solicitud al proveedor.
